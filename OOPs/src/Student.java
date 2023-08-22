@@ -1,0 +1,20 @@
+public class Student {
+    int rollNo;
+    String StudentName;
+
+    public static void main(String[] args) {
+        Student obj1 = new Student();
+        obj1.rollNo = 1;
+        obj1.StudentName = "Rohan";
+
+        System.out.println(obj1.rollNo);
+        System.out.println(obj1.StudentName);
+
+        Student obj2 = new Student();
+        obj2.rollNo = 2;
+        obj2.StudentName = "Rhea";
+        System.out.println(obj2.rollNo);
+        System.out.println(obj2.StudentName);
+
+    }
+}

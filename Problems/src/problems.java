@@ -1,0 +1,47 @@
+import java.util.ArrayList;
+import java.util.Collections;
+
+public class problems {
+
+}
+
+class Problems {
+     static void reverselist(ArrayList<Integer> list) {
+         int i =0 , j = list.size()-1;
+         while (i < j){
+             Integer temp = Integer.valueOf(list.get(i));
+             list.set(i, list.get(j));
+             list.set(j , temp);
+
+             i++;
+             j--;
+         }
+
+   }
+
+    public static void main(String[] args) {
+
+         ArrayList<Integer> list = new ArrayList<>();
+         list.add(0);
+        list.add(5);
+        list.add(10);
+        list.add(3);
+        list.add(5);
+        System.out.println("Original list "+ list);
+        Collections.sort(list);
+        System.out.println("Ascending Order "+ list );
+        Collections.sort(list, Collections.reverseOrder());
+        System.out.println("Descending Order"+ list);
+//        reverselist(list);
+//        System.out.println("Reverse List "+ list);\
+        ArrayList<String> l1 = new ArrayList<>();
+        l1.add("PAisa");
+        l1.add("hi");
+        l1.add("PAisa Hoga");
+        System.out.println("Original Gyaan" + l1);
+
+        Collections.sort(l1);
+        System.out.println("Sorted Gyaan Alphabetically "+ l1);
+//
+    }
+}

@@ -1,0 +1,6 @@
+# Get the friend's name from user input
+name = input("Enter your friend's name: ")
+
+# Display the welcome message
+print("Welcome to my home, " + name + "!")
+print("I'm so glad you could make it.")
